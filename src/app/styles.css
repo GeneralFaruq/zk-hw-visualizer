@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #1e1b4b, #0f0a2c);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+  padding: 2rem;
+}
+
+.visualizer {
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.5);
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #e0e0ff;
+}
+
+.input-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.input {
+  flex: 1;
+  padding: 0.8rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.button {
+  background: #22c55e;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #16a34a;
+}
+
+.result {
+  background: rgba(0, 0, 0, 0.2);
+  margin-top: 2rem;
+  border-radius: 15px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.category {
+  color: #facc15;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.progress-bar {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  height: 12px;
+  margin-top: 1rem;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(to right, #22c55e, #84cc16, #facc15);
+  border-radius: 10px;
+  transition: width 1s ease-in-out;
+}
+
+.score {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-top: 0.8rem;
+}
+
+.type {
+  color: #a5b4fc;
+  margin-top: 0.3rem;
+}
